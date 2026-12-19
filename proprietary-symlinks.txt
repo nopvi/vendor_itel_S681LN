@@ -1,0 +1,10 @@
+vendor/lib/hw/vulkan.ums9230.so:../egl/libGLES_mali.so
+vendor/lib/libOpenCL.so:libOpenCL.so.1.2
+vendor/lib/libOpenCL.so.1:libOpenCL.so.1.2
+vendor/lib/libOpenCL.so.1.1:libOpenCL.so.1.2
+vendor/lib/libOpenCL.so.1.2:libGLES_mali_cl.so
+vendor/lib64/hw/vulkan.ums9230.so:../egl/libGLES_mali.so
+vendor/lib64/libOpenCL.so:libOpenCL.so.1.2
+vendor/lib64/libOpenCL.so.1:libOpenCL.so.1.2
+vendor/lib64/libOpenCL.so.1.1:libOpenCL.so.1.2
+vendor/lib64/libOpenCL.so.1.2:libGLES_mali_cl.so

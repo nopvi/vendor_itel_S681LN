@@ -1,0 +1,7535 @@
+soong_namespace {
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_arm.graphics-V2-ndk_platform",
+	stem: "arm.graphics-V2-ndk_platform",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/arm.graphics-V2-ndk_platform.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/arm.graphics-V2-ndk_platform.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_arm.graphics-V3-ndk",
+	stem: "arm.graphics-V3-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/arm.graphics-V3-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/arm.graphics-V3-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_audioclient-types-aidl-cpp",
+	stem: "audioclient-types-aidl-cpp",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/audioclient-types-aidl-cpp.so"],
+			shared_libs: ["android.media.audio.common.types-V1-cpp"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/audioclient-types-aidl-cpp.so"],
+			shared_libs: ["android.media.audio.common.types-V1-cpp"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_av-types-aidl-cpp",
+	stem: "av-types-aidl-cpp",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/av-types-aidl-cpp.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/av-types-aidl-cpp.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libGLES_mali_egl",
+	stem: "libGLES_mali",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/egl/libGLES_mali.so"],
+			shared_libs: ["android.hardware.graphics.allocator-V1-ndk", "android.hardware.graphics.common-V3-ndk", "android.hardware.graphics.mapper@4.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/egl/libGLES_mali.so"],
+			shared_libs: ["android.hardware.graphics.allocator-V1-ndk", "android.hardware.graphics.common-V3-ndk", "android.hardware.graphics.mapper@4.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "egl",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_framework-permission-aidl-cpp",
+	stem: "framework-permission-aidl-cpp",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/framework-permission-aidl-cpp.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/framework-permission-aidl-cpp.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_android.hardware.audio.effect@7.0-impl_hw",
+	stem: "android.hardware.audio.effect@7.0-impl",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.audio.effect@7.0-impl.so"],
+			shared_libs: ["android.hardware.audio.common-util", "android.hardware.audio.common@7.0", "android.hardware.audio.common@7.0-util", "android.hardware.audio.effect@7.0", "android.hardware.audio.effect@7.0-util", "android.hidl.memory@1.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.audio.effect@7.0-impl.so"],
+			shared_libs: ["android.hardware.audio.common-util", "android.hardware.audio.common@7.0", "android.hardware.audio.common@7.0-util", "android.hardware.audio.effect@7.0", "android.hardware.audio.effect@7.0-util", "android.hidl.memory@1.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_android.hardware.audio@7.1-impl_hw",
+	stem: "android.hardware.audio@7.1-impl",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.audio@7.1-impl.so"],
+			shared_libs: ["android.hardware.audio.common-util", "android.hardware.audio.common@7.0", "android.hardware.audio.common@7.1-enums", "android.hardware.audio.common@7.1-util", "android.hardware.audio@7.0", "android.hardware.audio@7.1", "android.hardware.audio@7.1-util"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.audio@7.1-impl.so"],
+			shared_libs: ["android.hardware.audio.common-util", "android.hardware.audio.common@7.0", "android.hardware.audio.common@7.1-enums", "android.hardware.audio.common@7.1-util", "android.hardware.audio@7.0", "android.hardware.audio@7.1", "android.hardware.audio@7.1-util"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_android.hardware.boot@1.0-impl-1.2_hw",
+	stem: "android.hardware.boot@1.0-impl-1.2",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.boot@1.0-impl-1.2.so"],
+			shared_libs: ["android.hardware.boot@1.0", "android.hardware.boot@1.1", "android.hardware.boot@1.2"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.boot@1.0-impl-1.2.so"],
+			shared_libs: ["android.hardware.boot@1.0", "android.hardware.boot@1.1", "android.hardware.boot@1.2"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_android.hardware.gnss@2.1-impl_hw",
+	stem: "android.hardware.gnss@2.1-impl",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.gnss@2.1-impl.so"],
+			shared_libs: ["android.hardware.gnss.measurement_corrections@1.0", "android.hardware.gnss.measurement_corrections@1.1", "android.hardware.gnss.visibility_control@1.0", "android.hardware.gnss@1.0", "android.hardware.gnss@1.1", "android.hardware.gnss@2.0", "android.hardware.gnss@2.1"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.gnss@2.1-impl.so"],
+			shared_libs: ["android.hardware.gnss.measurement_corrections@1.0", "android.hardware.gnss.measurement_corrections@1.1", "android.hardware.gnss.visibility_control@1.0", "android.hardware.gnss@1.0", "android.hardware.gnss@1.1", "android.hardware.gnss@2.0", "android.hardware.gnss@2.1"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_android.hardware.graphics.allocator@4.0-impl-arm_hw",
+	stem: "android.hardware.graphics.allocator@4.0-impl-arm",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so"],
+			shared_libs: ["android.hardware.graphics.allocator@4.0", "android.hardware.graphics.common-V3-ndk", "android.hardware.graphics.common@1.2", "android.hardware.graphics.mapper@4.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.allocator@4.0-impl-arm.so"],
+			shared_libs: ["android.hardware.graphics.allocator@4.0", "android.hardware.graphics.common-V3-ndk", "android.hardware.graphics.common@1.2", "android.hardware.graphics.mapper@4.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_android.hardware.graphics.mapper@4.0-impl-arm_hw",
+	stem: "android.hardware.graphics.mapper@4.0-impl-arm",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so"],
+			shared_libs: ["android.hardware.graphics.common-V3-ndk", "android.hardware.graphics.common@1.2", "android.hardware.graphics.mapper@4.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-arm.so"],
+			shared_libs: ["android.hardware.graphics.common-V3-ndk", "android.hardware.graphics.common@1.2", "android.hardware.graphics.mapper@4.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_audio.bluetooth.ums9230_hw",
+	stem: "audio.bluetooth.ums9230",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/audio.bluetooth.ums9230.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/audio.bluetooth.ums9230.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_audio.primary.default_hw",
+	stem: "audio.primary.default",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/audio.primary.default.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/audio.primary.default.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_bootctrl.default_hw",
+	stem: "bootctrl.default",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/bootctrl.default.so"],
+			shared_libs: ["android.hardware.boot@1.1"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/bootctrl.default.so"],
+			shared_libs: ["android.hardware.boot@1.1"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_dpu.unisoc_hw",
+	stem: "dpu.unisoc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/dpu.unisoc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/dpu.unisoc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_gps.default_hw",
+	stem: "gps.default",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/gps.default.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/gps.default.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_gralloc.default_hw",
+	stem: "gralloc.default",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/gralloc.default.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/gralloc.default.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_gsp.unisoc_hw",
+	stem: "gsp.unisoc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/gsp.unisoc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/gsp.unisoc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_hwcomposer.unisoc_hw",
+	stem: "hwcomposer.unisoc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/hwcomposer.unisoc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/hwcomposer.unisoc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libwifi-hal-unisoc_hw",
+	stem: "libwifi-hal-unisoc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/libwifi-hal-unisoc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/libwifi-hal-unisoc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_power.default_hw",
+	stem: "power.default",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/power.default.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/power.default.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_sensors.unisoc_hw",
+	stem: "sensors.unisoc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/sensors.unisoc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/sensors.unisoc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_thermal.default_hw",
+	stem: "thermal.default",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/thermal.default.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/thermal.default.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_unisoc.bootctrl_hw",
+	stem: "unisoc.bootctrl",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/unisoc.bootctrl.so"],
+			shared_libs: ["android.hardware.boot@1.0", "android.hardware.boot@1.1", "android.hardware.boot@1.2"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/unisoc.bootctrl.so"],
+			shared_libs: ["android.hardware.boot@1.0", "android.hardware.boot@1.1", "android.hardware.boot@1.2"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vibrator.default_hw",
+	stem: "vibrator.default",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/vibrator.default.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/vibrator.default.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libAlgoServiceAdapter",
+	stem: "libAlgoServiceAdapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libAlgoServiceAdapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libAlgoServiceAdapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libGLES_mali_cl",
+	stem: "libGLES_mali_cl",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libGLES_mali_cl.so"],
+			shared_libs: ["android.hardware.graphics.mapper@4.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libGLES_mali_cl.so"],
+			shared_libs: ["android.hardware.graphics.mapper@4.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_lib_hdr10plus_tm",
+	stem: "lib_hdr10plus_tm",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/lib_hdr10plus_tm.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib_hdr10plus_tm.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libaudioclient_aidl_conversion",
+	stem: "libaudioclient_aidl_conversion",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libaudioclient_aidl_conversion.so"],
+			shared_libs: ["android.media.audio.common.types-V1-cpp"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libaudioclient_aidl_conversion.so"],
+			shared_libs: ["android.media.audio.common.types-V1-cpp"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libaudiofoundation",
+	stem: "libaudiofoundation",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libaudiofoundation.so"],
+			shared_libs: ["android.media.audio.common.types-V1-cpp"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libaudiofoundation.so"],
+			shared_libs: ["android.media.audio.common.types-V1-cpp"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libavcodec-58",
+	stem: "libavcodec-58",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libavcodec-58.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libavcodec-58.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libavutil-56",
+	stem: "libavutil-56",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libavutil-56.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libavutil-56.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_common",
+	stem: "libcodec2_unisoc_common",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_common.so"],
+			shared_libs: ["android.hardware.cas.native@1.0", "android.hardware.graphics.common@1.2", "android.hardware.graphics.mapper@4.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcodec2_unisoc_common.so"],
+			shared_libs: ["android.hardware.cas.native@1.0", "android.hardware.graphics.common@1.2", "android.hardware.graphics.mapper@4.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_deintl",
+	stem: "libcodec2_unisoc_deintl",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_deintl.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcodec2_unisoc_deintl.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_imaadpcm",
+	stem: "libcodec2_unisoc_imaadpcm",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_imaadpcm.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcodec2_unisoc_imaadpcm.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_store",
+	stem: "libcodec2_unisoc_store",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_store.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcodec2_unisoc_store.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_vndk",
+	stem: "libcodec2_vndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_vndk.so"],
+			shared_libs: ["android.hardware.graphics.bufferqueue@2.0", "android.hardware.graphics.common@1.2", "android.hardware.media.bufferpool@2.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcodec2_vndk.so"],
+			shared_libs: ["android.hardware.graphics.bufferqueue@2.0", "android.hardware.graphics.common@1.2", "android.hardware.media.bufferpool@2.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libdav1d",
+	stem: "libdav1d",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libdav1d.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdav1d.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libdrm",
+	stem: "libdrm",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libdrm.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdrm.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libeffects",
+	stem: "libeffects",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libeffects.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libeffects.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libeffectsconfig",
+	stem: "libeffectsconfig",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libeffectsconfig.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libeffectsconfig.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libgf_hal",
+	stem: "libgf_hal",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libgf_hal.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libgf_hal.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libgnssmgt",
+	stem: "libgnssmgt",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libgnssmgt.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libgnssmgt.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libhwbinder",
+	stem: "libhwbinder",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libhwbinder.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libhwbinder.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libimpl-ril",
+	stem: "libimpl-ril",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libimpl-ril.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libimpl-ril.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libmediahdrtosdrtransform",
+	stem: "libmediahdrtosdrtransform",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmediahdrtosdrtransform.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmediahdrtosdrtransform.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libmediautils_vendor",
+	stem: "libmediautils_vendor",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmediautils_vendor.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmediautils_vendor.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libmemion",
+	stem: "libmemion",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmemion.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmemion.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libmemunreachable",
+	stem: "libmemunreachable",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmemunreachable.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmemunreachable.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_av1dec_sw_sprd",
+	stem: "libomx_av1dec_sw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_av1dec_sw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_av1dec_sw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_avcdec_hw_sprd",
+	stem: "libomx_avcdec_hw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_avcdec_hw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_avcdec_hw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_avcdec_sw_sprd",
+	stem: "libomx_avcdec_sw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_avcdec_sw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_avcdec_sw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_avcdec_vt_sprd",
+	stem: "libomx_avcdec_vt_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_avcdec_vt_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_avcdec_vt_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_avcenc_hw_sprd",
+	stem: "libomx_avcenc_hw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_avcenc_hw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_avcenc_hw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_deintl_hw_sprd",
+	stem: "libomx_deintl_hw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_deintl_hw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_deintl_hw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_hevcdec_hw_sprd",
+	stem: "libomx_hevcdec_hw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_hevcdec_hw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_hevcdec_hw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_hevcdec_sw_sprd",
+	stem: "libomx_hevcdec_sw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_hevcdec_sw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_hevcdec_sw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_hevcenc_hw_sprd",
+	stem: "libomx_hevcenc_hw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_hevcenc_hw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_hevcenc_hw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_m4vh263dec_hw_sprd",
+	stem: "libomx_m4vh263dec_hw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_m4vh263dec_hw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_m4vh263dec_hw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_m4vh263dec_sw_sprd",
+	stem: "libomx_m4vh263dec_sw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_m4vh263dec_sw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_m4vh263dec_sw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_m4vh263enc_sw_sprd",
+	stem: "libomx_m4vh263enc_sw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_m4vh263enc_sw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_m4vh263enc_sw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_mp3enc_sprd",
+	stem: "libomx_mp3enc_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_mp3enc_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_mp3enc_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_vp9dec_hw_sprd",
+	stem: "libomx_vp9dec_hw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_vp9dec_hw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_vp9dec_hw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_vpxdec_hw_sprd",
+	stem: "libomx_vpxdec_hw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_vpxdec_hw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_vpxdec_hw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_vpxdec_sw_sprd",
+	stem: "libomx_vpxdec_sw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_vpxdec_sw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_vpxdec_sw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_vpxenc_hw_sprd",
+	stem: "libomx_vpxenc_hw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_vpxenc_hw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libomx_vpxenc_hw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libpowerhal_cli",
+	stem: "libpowerhal_cli",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libpowerhal_cli.so"],
+			shared_libs: ["android.hardware.power-V3-ndk"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libpowerhal_cli.so"],
+			shared_libs: ["android.hardware.power-V3-ndk"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libril-private",
+	stem: "libril-private",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libril-private.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libril-private.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_librilcore",
+	stem: "librilcore",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/librilcore.so"],
+			shared_libs: ["android.hardware.radio-V1-ndk", "android.hardware.radio.config-V1-ndk", "android.hardware.radio.data-V1-ndk", "android.hardware.radio.deprecated@1.0", "android.hardware.radio.messaging-V1-ndk", "android.hardware.radio.modem-V1-ndk", "android.hardware.radio.network-V1-ndk", "android.hardware.radio.sim-V1-ndk", "android.hardware.radio.voice-V1-ndk", "android.hardware.radio@1.0", "android.hardware.radio@1.1", "android.hardware.radio@1.2", "android.hardware.secure_element@1.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/librilcore.so"],
+			shared_libs: ["android.hardware.radio-V1-ndk", "android.hardware.radio.config-V1-ndk", "android.hardware.radio.data-V1-ndk", "android.hardware.radio.deprecated@1.0", "android.hardware.radio.messaging-V1-ndk", "android.hardware.radio.modem-V1-ndk", "android.hardware.radio.network-V1-ndk", "android.hardware.radio.sim-V1-ndk", "android.hardware.radio.voice-V1-ndk", "android.hardware.radio@1.0", "android.hardware.radio@1.1", "android.hardware.radio@1.2", "android.hardware.secure_element@1.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_librilutils",
+	stem: "librilutils",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/librilutils.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/librilutils.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libsensorlistcfg",
+	stem: "libsensorlistcfg",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsensorlistcfg.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsensorlistcfg.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libsensorndkbridge",
+	stem: "libsensorndkbridge",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsensorndkbridge.so"],
+			shared_libs: ["android.frameworks.sensorservice@1.0", "android.hardware.sensors@1.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsensorndkbridge.so"],
+			shared_libs: ["android.frameworks.sensorservice@1.0", "android.hardware.sensors@1.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libsfplugin_ccodec_utils",
+	stem: "libsfplugin_ccodec_utils",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsfplugin_ccodec_utils.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsfplugin_ccodec_utils.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libshmemcompat",
+	stem: "libshmemcompat",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libshmemcompat.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libshmemcompat.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libshmemutil",
+	stem: "libshmemutil",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libshmemutil.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libshmemutil.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libsprd_omx_core",
+	stem: "libsprd_omx_core",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsprd_omx_core.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsprd_omx_core.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libsprdaudiohal@7.0",
+	stem: "libsprdaudiohal@7.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsprdaudiohal@7.0.so"],
+			shared_libs: ["android.hardware.audio.common-util", "android.hardware.audio.common@7.0", "android.hardware.audio.common@7.0-util", "android.hardware.audio@7.0", "android.hardware.audio@7.0-util", "android.hidl.allocator@1.0", "android.hidl.memory@1.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsprdaudiohal@7.0.so"],
+			shared_libs: ["android.hardware.audio.common-util", "android.hardware.audio.common@7.0", "android.hardware.audio.common@7.0-util", "android.hardware.audio@7.0", "android.hardware.audio@7.0-util", "android.hidl.allocator@1.0", "android.hidl.memory@1.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libsprdaudiohal_deathhandlerv7",
+	stem: "libsprdaudiohal_deathhandlerv7",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsprdaudiohal_deathhandlerv7.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsprdaudiohal_deathhandlerv7.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libsprdaudiohalv7",
+	stem: "libsprdaudiohalv7",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsprdaudiohalv7.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsprdaudiohalv7.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libstagefright_bufferpool@2.0.1",
+	stem: "libstagefright_bufferpool@2.0.1",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libstagefright_bufferpool@2.0.1.so"],
+			shared_libs: ["android.hardware.media.bufferpool@2.0"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libstagefright_bufferpool@2.0.1.so"],
+			shared_libs: ["android.hardware.media.bufferpool@2.0"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libstagefrighthw",
+	stem: "libstagefrighthw",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libstagefrighthw.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libstagefrighthw.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libswresample-3",
+	stem: "libswresample-3",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libswresample-3.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libswresample-3.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libswscale-5",
+	stem: "libswscale-5",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libswscale-5.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libswscale-5.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libsysoffloadstream",
+	stem: "libsysoffloadstream",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsysoffloadstream.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsysoffloadstream.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libteec",
+	stem: "libteec",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libteec.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libteec.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libteecPlatform",
+	stem: "libteecPlatform",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libteecPlatform.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libteecPlatform.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libtinycompress",
+	stem: "libtinycompress",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libtinycompress.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libtinycompress.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libtinycompress_unisoc",
+	stem: "libtinycompress_unisoc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libtinycompress_unisoc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libtinycompress_unisoc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libtinyxml",
+	stem: "libtinyxml",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libtinyxml.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libtinyxml.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libtrusty",
+	stem: "libtrusty",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libtrusty.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libtrusty.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libtrustyHalHelper",
+	stem: "libtrustyHalHelper",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libtrustyHalHelper.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libtrustyHalHelper.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libvendor.goodix.hardware.biometrics.fingerprint@2.1",
+	stem: "libvendor.goodix.hardware.biometrics.fingerprint@2.1",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libvendor.goodix.hardware.biometrics.fingerprint@2.1.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint@2.1.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libvideo_share_memory",
+	stem: "libvideo_share_memory",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libvideo_share_memory.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libvideo_share_memory.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libwcn-vendor",
+	stem: "libwcn-vendor",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libwcn-vendor.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libwcn-vendor.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_shared-file-region-aidl-cpp",
+	stem: "shared-file-region-aidl-cpp",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/shared-file-region-aidl-cpp.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/shared-file-region-aidl-cpp.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.algoservice@1.0",
+	stem: "vendor.sprd.hardware.algoservice@1.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.sprd.hardware.algoservice@1.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.algoservice@1.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.boot@1.2",
+	stem: "vendor.sprd.hardware.boot@1.2",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.sprd.hardware.boot@1.2.so"],
+			shared_libs: ["android.hardware.boot@1.0", "android.hardware.boot@1.1", "android.hardware.boot@1.2"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.boot@1.2.so"],
+			shared_libs: ["android.hardware.boot@1.0", "android.hardware.boot@1.1", "android.hardware.boot@1.2"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.enhance-V1-ndk",
+	stem: "vendor.sprd.hardware.enhance-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.sprd.hardware.enhance-V1-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.enhance-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.trusty-V1-ndk",
+	stem: "vendor.sprd.hardware.trusty-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.sprd.hardware.trusty-V1-ndk.so"],
+			shared_libs: ["android.hardware.common-V2-ndk"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.trusty-V1-ndk.so"],
+			shared_libs: ["android.hardware.common-V2-ndk"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.trusty@1.0",
+	stem: "vendor.sprd.hardware.trusty@1.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.sprd.hardware.trusty@1.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.trusty@1.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.unisoc.hardware.power-V1-ndk",
+	stem: "vendor.unisoc.hardware.power-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.unisoc.hardware.power-V1-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.unisoc.hardware.power-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.unisoc.hardware.radio-V1-ndk",
+	stem: "vendor.unisoc.hardware.radio-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.unisoc.hardware.radio-V1-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.unisoc.hardware.radio-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.unisoc.hardware.radio.data-V1-ndk",
+	stem: "vendor.unisoc.hardware.radio.data-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.unisoc.hardware.radio.data-V1-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.unisoc.hardware.radio.data-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.unisoc.hardware.radio.ims-V1-ndk",
+	stem: "vendor.unisoc.hardware.radio.ims-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.unisoc.hardware.radio.ims-V1-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.unisoc.hardware.radio.ims-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.unisoc.hardware.radio.messaging-V1-ndk",
+	stem: "vendor.unisoc.hardware.radio.messaging-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.unisoc.hardware.radio.messaging-V1-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.unisoc.hardware.radio.messaging-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.unisoc.hardware.radio.modem-V1-ndk",
+	stem: "vendor.unisoc.hardware.radio.modem-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.unisoc.hardware.radio.modem-V1-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.unisoc.hardware.radio.modem-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.unisoc.hardware.radio.network-V1-ndk",
+	stem: "vendor.unisoc.hardware.radio.network-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.unisoc.hardware.radio.network-V1-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.unisoc.hardware.radio.network-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.unisoc.hardware.radio.sim-V1-ndk",
+	stem: "vendor.unisoc.hardware.radio.sim-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.unisoc.hardware.radio.sim-V1-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.unisoc.hardware.radio.sim-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.unisoc.hardware.radio.voice-V1-ndk",
+	stem: "vendor.unisoc.hardware.radio.voice-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/vendor.unisoc.hardware.radio.voice-V1-ndk.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.unisoc.hardware.radio.voice-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libaudiomiscctl_whale",
+	stem: "libaudiomiscctl_whale",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libaudiomiscctl_whale.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libavservices_minijail",
+	stem: "libavservices_minijail",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libavservices_minijail.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_hidl@1.0",
+	stem: "libcodec2_hidl@1.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_hidl@1.0.so"],
+			shared_libs: ["android.hardware.graphics.bufferqueue@1.0", "android.hardware.graphics.bufferqueue@2.0", "android.hardware.graphics.common@1.0", "android.hardware.media.bufferpool@2.0", "android.hardware.media.c2@1.0", "android.hardware.media.omx@1.0", "android.hardware.media@1.0"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_hidl@1.1",
+	stem: "libcodec2_hidl@1.1",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_hidl@1.1.so"],
+			shared_libs: ["android.hardware.graphics.bufferqueue@1.0", "android.hardware.graphics.bufferqueue@2.0", "android.hardware.graphics.common@1.0", "android.hardware.media.bufferpool@2.0", "android.hardware.media.c2@1.0", "android.hardware.media.c2@1.1", "android.hardware.media.omx@1.0", "android.hardware.media@1.0"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_hidl_plugin",
+	stem: "libcodec2_hidl_plugin",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_hidl_plugin.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_av1dec",
+	stem: "libcodec2_unisoc_av1dec",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_av1dec.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_avcdec",
+	stem: "libcodec2_unisoc_avcdec",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_avcdec.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_avcenc",
+	stem: "libcodec2_unisoc_avcenc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_avcenc.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_h263dec",
+	stem: "libcodec2_unisoc_h263dec",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_h263dec.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_h263enc",
+	stem: "libcodec2_unisoc_h263enc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_h263enc.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_hevcdec",
+	stem: "libcodec2_unisoc_hevcdec",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_hevcdec.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_hevcenc",
+	stem: "libcodec2_unisoc_hevcenc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_hevcenc.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_mp3dec",
+	stem: "libcodec2_unisoc_mp3dec",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_mp3dec.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_mp3dec_L1",
+	stem: "libcodec2_unisoc_mp3dec_L1",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_mp3dec_L1.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_mp3dec_L2",
+	stem: "libcodec2_unisoc_mp3dec_L2",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_mp3dec_L2.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_mp3enc",
+	stem: "libcodec2_unisoc_mp3enc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_mp3enc.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_mpeg4dec",
+	stem: "libcodec2_unisoc_mpeg4dec",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_mpeg4dec.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_mpeg4enc",
+	stem: "libcodec2_unisoc_mpeg4enc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_mpeg4enc.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_vp8dec",
+	stem: "libcodec2_unisoc_vp8dec",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_vp8dec.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcodec2_unisoc_vp9dec",
+	stem: "libcodec2_unisoc_vp9dec",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libcodec2_unisoc_vp9dec.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libomx_mp3dec_sprd",
+	stem: "libomx_mp3dec_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libomx_mp3dec_sprd.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libprotobuf-cpp-lite-3.9.1",
+	stem: "libprotobuf-cpp-lite-3.9.1",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libprotobuf-cpp-lite-3.9.1.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libvpx",
+	stem: "libvpx",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libvpx.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libwvaidl",
+	stem: "libwvaidl",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libwvaidl.so"],
+			shared_libs: ["android.hardware.drm-V1-ndk"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.trusty-impl_hw",
+	stem: "vendor.sprd.hardware.trusty-impl",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/vendor.sprd.hardware.trusty-impl.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_lib_android_keymaster_keymint_utils",
+	stem: "lib_android_keymaster_keymint_utils",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib_android_keymaster_keymint_utils.so"],
+			shared_libs: ["android.hardware.security.keymint-V2-ndk"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libatci",
+	stem: "libatci",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libatci.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libbt-sprd_suite",
+	stem: "libbt-sprd_suite",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libbt-sprd_suite.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcppbor_external",
+	stem: "libcppbor_external",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcppbor_external.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libcppcose_rkp",
+	stem: "libcppcose_rkp",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcppcose_rkp.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libengbt",
+	stem: "libengbt",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libengbt.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libiwnpi",
+	stem: "libiwnpi",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libiwnpi.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libkernelbootcp.trusty",
+	stem: "libkernelbootcp.trusty",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libkernelbootcp.trusty.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libkeymaster_messages",
+	stem: "libkeymaster_messages",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libkeymaster_messages.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libkeymaster_portable",
+	stem: "libkeymaster_portable",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libkeymaster_portable.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libkeymint",
+	stem: "libkeymint",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libkeymint.so"],
+			shared_libs: ["android.hardware.security.keymint-V2-ndk", "android.hardware.security.secureclock-V1-ndk", "android.hardware.security.sharedsecret-V1-ndk"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libkeystore-engine-wifi-hidl",
+	stem: "libkeystore-engine-wifi-hidl",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libkeystore-engine-wifi-hidl.so"],
+			shared_libs: ["android.system.keystore2-V1-ndk"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libkeystore-wifi-hidl",
+	stem: "libkeystore-wifi-hidl",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libkeystore-wifi-hidl.so"],
+			shared_libs: ["android.system.wifi.keystore@1.0"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libpuresoftkeymasterdevice",
+	stem: "libpuresoftkeymasterdevice",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libpuresoftkeymasterdevice.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libsoft_attestation_cert",
+	stem: "libsoft_attestation_cert",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsoft_attestation_cert.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libtranlog",
+	stem: "libtranlog",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libtranlog.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_libwifi-hal",
+	stem: "libwifi-hal",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libwifi-hal.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_power.sprd",
+	stem: "power.sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/power.sprd.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.biometrics.fingerprint@2.1",
+	stem: "vendor.sprd.hardware.biometrics.fingerprint@2.1",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.biometrics.fingerprint@2.1.so"],
+			shared_libs: ["android.hardware.biometrics.fingerprint@2.1"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.connmgr@1.0",
+	stem: "vendor.sprd.hardware.connmgr@1.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.connmgr@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.gnss@1.0",
+	stem: "vendor.sprd.hardware.gnss@1.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.gnss@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.network-V1-ndk",
+	stem: "vendor.sprd.hardware.network-V1-ndk",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.network-V1-ndk.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.thermal@1.0",
+	stem: "vendor.sprd.hardware.thermal@1.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.thermal@1.0.so"],
+			shared_libs: ["android.hardware.thermal@1.0", "android.hardware.thermal@2.0"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.thermal@2.0",
+	stem: "vendor.sprd.hardware.thermal@2.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.thermal@2.0.so"],
+			shared_libs: ["android.hardware.thermal@1.0", "android.hardware.thermal@2.0"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_vendor_vendor.sprd.hardware.wcn@1.0",
+	stem: "vendor.sprd.hardware.wcn@1.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.wcn@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_camera.ums9230_hw",
+	stem: "camera.ums9230",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/hw/camera.ums9230.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/hw/camera.ums9230.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	relative_install_path: "hw",
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libArcFilterImageEngine",
+	stem: "libArcFilterImageEngine",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libArcFilterImageEngine.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libArcFilterImageEngine.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libBokeh2Frames",
+	stem: "libBokeh2Frames",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libBokeh2Frames.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libBokeh2Frames.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libDefog",
+	stem: "libDefog",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libDefog.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libDefog.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libDualCam_OnliCalib",
+	stem: "libDualCam_OnliCalib",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libDualCam_OnliCalib.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libDualCam_OnliCalib.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libFaceDetectV3",
+	stem: "libFaceDetectV3",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libFaceDetectV3.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libFaceDetectV3.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libFaceDetectV3_SDK",
+	stem: "libFaceDetectV3_SDK",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libFaceDetectV3_SDK.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libFaceDetectV3_SDK.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libJiGanYuvSuperNight",
+	stem: "libJiGanYuvSuperNight",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libJiGanYuvSuperNight.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libJiGanYuvSuperNight.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libMNN",
+	stem: "libMNN",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libMNN.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libMNN.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libSegLite",
+	stem: "libSegLite",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libSegLite.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libSegLite.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libSprdGpuFilter",
+	stem: "libSprdGpuFilter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libSprdGpuFilter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libSprdGpuFilter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libSprdImageFilter",
+	stem: "libSprdImageFilter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libSprdImageFilter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libSprdImageFilter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libSprdImageFilterAdapter",
+	stem: "libSprdImageFilterAdapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libSprdImageFilterAdapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libSprdImageFilterAdapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libSprdMfnrAdapter",
+	stem: "libSprdMfnrAdapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libSprdMfnrAdapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libSprdMfnrAdapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libSprdVideoHDR",
+	stem: "libSprdVideoHDR",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libSprdVideoHDR.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libSprdVideoHDR.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libStPortraitRepair",
+	stem: "libStPortraitRepair",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libStPortraitRepair.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libStPortraitRepair.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTfliteWrapper",
+	stem: "libTfliteWrapper",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTfliteWrapper.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTfliteWrapper.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTranArcFilter",
+	stem: "libTranArcFilter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTranArcFilter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTranArcFilter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTranArcLowLight",
+	stem: "libTranArcLowLight",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTranArcLowLight.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTranArcLowLight.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTranExtImgProc",
+	stem: "libTranExtImgProc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTranExtImgProc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTranExtImgProc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTranExtInterface",
+	stem: "libTranExtInterface",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTranExtInterface.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTranExtInterface.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTranEyeDetect",
+	stem: "libTranEyeDetect",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTranEyeDetect.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTranEyeDetect.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTranFaceBeauty",
+	stem: "libTranFaceBeauty",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTranFaceBeauty.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTranFaceBeauty.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTranMorphoHDSR",
+	stem: "libTranMorphoHDSR",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTranMorphoHDSR.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTranMorphoHDSR.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTranSTSingleBlur",
+	stem: "libTranSTSingleBlur",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTranSTSingleBlur.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTranSTSingleBlur.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTranSmartObjectDetect",
+	stem: "libTranSmartObjectDetect",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTranSmartObjectDetect.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTranSmartObjectDetect.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTranWaterMark",
+	stem: "libTranWaterMark",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTranWaterMark.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTranWaterMark.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTran_Log",
+	stem: "libTran_Log",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTran_Log.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTran_Log.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libTrancolorlevel",
+	stem: "libTrancolorlevel",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libTrancolorlevel.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libTrancolorlevel.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libWT",
+	stem: "libWT",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libWT.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libWT.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libXMPCore",
+	stem: "libXMPCore",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libXMPCore.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libXMPCore.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libXMPFiles",
+	stem: "libXMPFiles",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libXMPFiles.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libXMPFiles.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_lib_camera_frc",
+	stem: "lib_camera_frc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/lib_camera_frc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/lib_camera_frc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_lib_faceskinseg_vdsp",
+	stem: "lib_faceskinseg_vdsp",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/lib_faceskinseg_vdsp.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/lib_faceskinseg_vdsp.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libae",
+	stem: "libae",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libae.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libae.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libae3.x",
+	stem: "libae3.x",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libae3.x.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libae3.x.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libaf3.2",
+	stem: "libaf3.2",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libaf3.2.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libaf3.2.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libaf3.2_le",
+	stem: "libaf3.2_le",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libaf3.2_le.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libaf3.2_le.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libaftrigger",
+	stem: "libaftrigger",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libaftrigger.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libaftrigger.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libalsc3.2",
+	stem: "libalsc3.2",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libalsc3.2.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libalsc3.2.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libamipengine",
+	stem: "libamipengine",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libamipengine.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libamipengine.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libanc_night",
+	stem: "libanc_night",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libanc_night.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libanc_night.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libatm",
+	stem: "libatm",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libatm.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libatm.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libawb",
+	stem: "libawb",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libawb.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libawb.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libawb1",
+	stem: "libawb1",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libawb1.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libawb1.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libawb3.2",
+	stem: "libawb3.2",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libawb3.2.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libawb3.2.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libbokeh_depth",
+	stem: "libbokeh_depth",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libbokeh_depth.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libbokeh_depth.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libbokeh_depth_adapter",
+	stem: "libbokeh_depth_adapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libbokeh_depth_adapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libbokeh_depth_adapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libbokeh_gaussian",
+	stem: "libbokeh_gaussian",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libbokeh_gaussian.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libbokeh_gaussian.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libbokeh_gaussian_adapter",
+	stem: "libbokeh_gaussian_adapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libbokeh_gaussian_adapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libbokeh_gaussian_adapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libbokeh_gaussian_cap",
+	stem: "libbokeh_gaussian_cap",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libbokeh_gaussian_cap.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libbokeh_gaussian_cap.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcalcsharpness",
+	stem: "libcalcsharpness",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcalcsharpness.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcalcsharpness.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamAe4.0",
+	stem: "libcamAe4.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamAe4.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamAe4.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamAf4.0",
+	stem: "libcamAf4.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamAf4.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamAf4.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamAlsc4.0",
+	stem: "libcamAlsc4.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamAlsc4.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamAlsc4.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamAwb4.0",
+	stem: "libcamAwb4.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamAwb4.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamAwb4.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamPcc4.0",
+	stem: "libcamPcc4.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamPcc4.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamPcc4.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamPd4.0",
+	stem: "libcamPd4.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamPd4.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamPd4.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcam_otp_parser",
+	stem: "libcam_otp_parser",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcam_otp_parser.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcam_otp_parser.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamafl4.0",
+	stem: "libcamafl4.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamafl4.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamafl4.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcambr_isp2.7",
+	stem: "libcambr_isp2.7",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcambr_isp2.7.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcambr_isp2.7.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamcommon",
+	stem: "libcamcommon",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamcommon.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamcommon.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamdfa",
+	stem: "libcamdfa",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamdfa.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamdfa.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamfacebeauty",
+	stem: "libcamfacebeauty",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamfacebeauty.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamfacebeauty.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamfaceskinseg",
+	stem: "libcamfaceskinseg",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamfaceskinseg.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamfaceskinseg.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamfb",
+	stem: "libcamfb",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamfb.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamfb.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamlpt",
+	stem: "libcamlpt",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamlpt.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamlpt.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcammem",
+	stem: "libcammem",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcammem.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcammem.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamoem",
+	stem: "libcamoem",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamoem.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamoem.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcampm_isp2.7",
+	stem: "libcampm_isp2.7",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcampm_isp2.7.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcampm_isp2.7.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcampmloader",
+	stem: "libcampmloader",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcampmloader.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcampmloader.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamppm",
+	stem: "libcamppm",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamppm.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamppm.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamps",
+	stem: "libcamps",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamps.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamps.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcamsensor",
+	stem: "libcamsensor",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcamsensor.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcamsensor.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcds_if_gpu_v2.0",
+	stem: "libcds_if_gpu_v2.0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcds_if_gpu_v2.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcds_if_gpu_v2.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcds_if_sensor_config",
+	stem: "libcds_if_sensor_config",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcds_if_sensor_config.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcds_if_sensor_config.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcds_register",
+	stem: "libcds_register",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcds_register.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcds_register.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libceres_online",
+	stem: "libceres_online",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libceres_online.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libceres_online.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcolorlevel",
+	stem: "libcolorlevel",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcolorlevel.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcolorlevel.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libcppdrv_r6p0",
+	stem: "libcppdrv_r6p0",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libcppdrv_r6p0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libcppdrv_r6p0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libdeflicker",
+	stem: "libdeflicker",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libdeflicker.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libdeflicker.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libdfa",
+	stem: "libdfa",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libdfa.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libdfa.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libeyedetector",
+	stem: "libeyedetector",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libeyedetector.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libeyedetector.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libfacealgapi",
+	stem: "libfacealgapi",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libfacealgapi.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libfacealgapi.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libfaceanalyze_SDK",
+	stem: "libfaceanalyze_SDK",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libfaceanalyze_SDK.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libfaceanalyze_SDK.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libfaceskinseg",
+	stem: "libfaceskinseg",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libfaceskinseg.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libfaceskinseg.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libflash",
+	stem: "libflash",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libflash.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libflash.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libfrc",
+	stem: "libfrc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libfrc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libfrc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libgesture_mnn",
+	stem: "libgesture_mnn",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libgesture_mnn.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libgesture_mnn.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libgtm",
+	stem: "libgtm",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libgtm.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libgtm.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libgyrostab",
+	stem: "libgyrostab",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libgyrostab.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libgyrostab.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libhdr",
+	stem: "libhdr",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libhdr.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libhdr.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libinfo",
+	stem: "libinfo",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libinfo.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libinfo.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libinterface",
+	stem: "libinterface",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libinterface.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libinterface.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libispalg",
+	stem: "libispalg",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libispalg.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libispalg.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libiss",
+	stem: "libiss",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libiss.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libiss.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libitdfacebeauty",
+	stem: "libitdfacebeauty",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libitdfacebeauty.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libitdfacebeauty.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libkey",
+	stem: "libkey",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libkey.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libkey.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblightportrait",
+	stem: "liblightportrait",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblightportrait.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblightportrait.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblightweightpipeline",
+	stem: "liblightweightpipeline",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblightweightpipeline.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblightweightpipeline.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblsc",
+	stem: "liblsc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblsc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblsc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblwp3rdnodes",
+	stem: "liblwp3rdnodes",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblwp3rdnodes.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblwp3rdnodes.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblwpAdapter",
+	stem: "liblwpAdapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblwpAdapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblwpAdapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblwpcommon",
+	stem: "liblwpcommon",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblwpcommon.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblwpcommon.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblwphwnodes",
+	stem: "liblwphwnodes",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblwphwnodes.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblwphwnodes.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblwpparser",
+	stem: "liblwpparser",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblwpparser.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblwpparser.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblwpswnodes.dummy",
+	stem: "liblwpswnodes.dummy",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblwpswnodes.dummy.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblwpswnodes.dummy.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblwpswnodes",
+	stem: "liblwpswnodes",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblwpswnodes.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblwpswnodes.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_liblwptranpluginnodes",
+	stem: "liblwptranpluginnodes",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/liblwptranpluginnodes.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/liblwptranpluginnodes.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libmfnr",
+	stem: "libmfnr",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libmfnr.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libmfnr.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libmfnr_SD",
+	stem: "libmfnr_SD",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libmfnr_SD.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libmfnr_SD.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libmorpho_video_stabilizer",
+	stem: "libmorpho_video_stabilizer",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libmorpho_video_stabilizer.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libmorpho_video_stabilizer.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libomx_MF2SF_sw_sprd",
+	stem: "libomx_MF2SF_sw_sprd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libomx_MF2SF_sw_sprd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libomx_MF2SF_sw_sprd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libpdalgo",
+	stem: "libpdalgo",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libpdalgo.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libpdalgo.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libpipelinelog",
+	stem: "libpipelinelog",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libpipelinelog.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libpipelinelog.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libpss_isp2.7",
+	stem: "libpss_isp2.7",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libpss_isp2.7.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libpss_isp2.7.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsensor_s5kgd2sp",
+	stem: "libsensor_s5kgd2sp",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsensor_s5kgd2sp.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsensor_s5kgd2sp.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsensor_s5kjn1",
+	stem: "libsensor_s5kjn1",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsensor_s5kjn1.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsensor_s5kjn1.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsmartdetector",
+	stem: "libsmartdetector",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsmartdetector.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsmartdetector.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprd_aidepth_bokeh",
+	stem: "libsprd_aidepth_bokeh",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprd_aidepth_bokeh.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprd_aidepth_bokeh.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprd_gesture_adapter",
+	stem: "libsprd_gesture_adapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprd_gesture_adapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprd_gesture_adapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprd_mfsr",
+	stem: "libsprd_mfsr",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprd_mfsr.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprd_mfsr.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprd_portrait_cap",
+	stem: "libsprd_portrait_cap",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprd_portrait_cap.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprd_portrait_cap.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprd_portrait_cap_adapter",
+	stem: "libsprd_portrait_cap_adapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprd_portrait_cap_adapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprd_portrait_cap_adapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprd_portrait_seg",
+	stem: "libsprd_portrait_seg",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprd_portrait_seg.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprd_portrait_seg.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprd_portrait_seg_adapter",
+	stem: "libsprd_portrait_seg_adapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprd_portrait_seg_adapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprd_portrait_seg_adapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprd_raw_ai_mfnr",
+	stem: "libsprd_raw_ai_mfnr",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprd_raw_ai_mfnr.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprd_raw_ai_mfnr.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprd_raw_mfnr",
+	stem: "libsprd_raw_mfnr",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprd_raw_mfnr.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprd_raw_mfnr.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprd_raw_mfnr_adapter",
+	stem: "libsprd_raw_mfnr_adapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprd_raw_mfnr_adapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprd_raw_mfnr_adapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdaic",
+	stem: "libsprdaic",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdaic.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdaic.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdaidepthadapter",
+	stem: "libsprdaidepthadapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdaidepthadapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdaidepthadapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdaifacebeauty",
+	stem: "libsprdaifacebeauty",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdaifacebeauty.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdaifacebeauty.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdaisfnr",
+	stem: "libsprdaisfnr",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdaisfnr.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdaisfnr.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdaisfnradapter",
+	stem: "libsprdaisfnradapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdaisfnradapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdaisfnradapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdbokeh",
+	stem: "libsprdbokeh",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdbokeh.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdbokeh.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdbokeh_adapter",
+	stem: "libsprdbokeh_adapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdbokeh_adapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdbokeh_adapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdcamalgassist",
+	stem: "libsprdcamalgassist",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdcamalgassist.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdcamalgassist.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdcnr",
+	stem: "libsprdcnr",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdcnr.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdcnr.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprddepth",
+	stem: "libsprddepth",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprddepth.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprddepth.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprddepthadapter",
+	stem: "libsprddepthadapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprddepthadapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprddepthadapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprddre",
+	stem: "libsprddre",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprddre.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprddre.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprddrepro",
+	stem: "libsprddrepro",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprddrepro.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprddrepro.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprddreproadapter",
+	stem: "libsprddreproadapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprddreproadapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprddreproadapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfacebeauty",
+	stem: "libsprdfacebeauty",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfacebeauty.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfacebeauty.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfacebeauty_vdsp",
+	stem: "libsprdfacebeauty_vdsp",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfacebeauty_vdsp.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfacebeauty_vdsp.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfacebeautyfdr",
+	stem: "libsprdfacebeautyfdr",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfacebeautyfdr.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfacebeautyfdr.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfar",
+	stem: "libsprdfar",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfar.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfar.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfarcnn_SDK",
+	stem: "libsprdfarcnn_SDK",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfarcnn_SDK.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfarcnn_SDK.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfd",
+	stem: "libsprdfd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfd_SDK",
+	stem: "libsprdfd_SDK",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfd_SDK.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfd_SDK.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfd_hw",
+	stem: "libsprdfd_hw",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfd_hw.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfd_hw.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfdadapter",
+	stem: "libsprdfdadapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfdadapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfdadapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfdr",
+	stem: "libsprdfdr",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfdr.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfdr.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdfdradapter",
+	stem: "libsprdfdradapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdfdradapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdfdradapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdhdr",
+	stem: "libsprdhdr",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdhdr.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdhdr.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdhdr3",
+	stem: "libsprdhdr3",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdhdr3.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdhdr3.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdhdr4",
+	stem: "libsprdhdr4",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdhdr4.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdhdr4.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdhdradapter",
+	stem: "libsprdhdradapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdhdradapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdhdradapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdlsc",
+	stem: "libsprdlsc",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdlsc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdlsc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdmd",
+	stem: "libsprdmd",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdmd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdmd.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdmfsradapter",
+	stem: "libsprdmfsradapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdmfsradapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdmfsradapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdorb",
+	stem: "libsprdorb",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdorb.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdorb.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdscenedetect",
+	stem: "libsprdscenedetect",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdscenedetect.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdscenedetect.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdvideohdradapter",
+	stem: "libsprdvideohdradapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdvideohdradapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdvideohdradapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdwarp",
+	stem: "libsprdwarp",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdwarp.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdwarp.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdwarpadapter",
+	stem: "libsprdwarpadapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdwarpadapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdwarpadapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdwarppro",
+	stem: "libsprdwarppro",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdwarppro.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdwarppro.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libsprdwtadapter",
+	stem: "libsprdwtadapter",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libsprdwtadapter.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libsprdwtadapter.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libstblur_capture_api",
+	stem: "libstblur_capture_api",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libstblur_capture_api.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libstblur_capture_api.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libtensorflowlite_c",
+	stem: "libtensorflowlite_c",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libtensorflowlite_c.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libtensorflowlite_c.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libumnn",
+	stem: "libumnn",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libumnn.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libumnn.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libunnengine",
+	stem: "libunnengine",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libunnengine.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libunnengine.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libverify",
+	stem: "libverify",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libverify.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libverify.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libxtm",
+	stem: "libxtm",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libxtm.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libxtm.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "s681ln_odm_libyuv420_scaler",
+	stem: "libyuv420_scaler",
+	owner: "itel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/odm/lib/libyuv420_scaler.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/odm/lib64/libyuv420_scaler.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	device_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_charge_bin",
+	stem: "charge",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/charge"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_charged_bin",
+	stem: "charged",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/charged"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_connmgr_bin",
+	stem: "connmgr",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/connmgr"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_gpsd_bin",
+	stem: "gpsd",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/gpsd"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.audio.service_bin_hw",
+	stem: "android.hardware.audio.service",
+	compile_multilib: "32",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.audio.service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.bluetooth@1.1-service.unisoc_bin_hw",
+	stem: "android.hardware.bluetooth@1.1-service.unisoc",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.bluetooth@1.1"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.bluetooth@1.1-service.unisoc"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.camera.provider@2.4-service_bin_hw",
+	stem: "android.hardware.camera.provider@2.4-service",
+	compile_multilib: "32",
+	shared_libs: ["android.hardware.camera.common@1.0", "android.hardware.camera.device@1.0", "android.hardware.camera.device@3.2", "android.hardware.camera.device@3.3", "android.hardware.camera.device@3.4", "android.hardware.camera.device@3.5", "android.hardware.camera.provider@2.4", "android.hardware.graphics.mapper@2.0", "android.hardware.graphics.mapper@3.0", "android.hardware.graphics.mapper@4.0", "android.hidl.allocator@1.0", "android.hidl.memory@1.0"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.camera.provider@2.4-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.drm-service.widevine_bin_hw",
+	stem: "android.hardware.drm-service.widevine",
+	compile_multilib: "32",
+	shared_libs: ["android.hardware.drm-V1-ndk"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.drm-service.widevine"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.gatekeeper@1.0-service.trusty_bin_hw",
+	stem: "android.hardware.gatekeeper@1.0-service.trusty",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.gatekeeper@1.0"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.gatekeeper@1.0-service.trusty"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.graphics.allocator@4.0-service_bin_hw",
+	stem: "android.hardware.graphics.allocator@4.0-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.graphics.allocator@4.0"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.graphics.allocator@4.0-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.graphics.composer@2.4-service_bin_hw",
+	stem: "android.hardware.graphics.composer@2.4-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.graphics.composer@2.1", "android.hardware.graphics.composer@2.1-resources", "android.hardware.graphics.composer@2.2", "android.hardware.graphics.composer@2.2-resources", "android.hardware.graphics.composer@2.3", "android.hardware.graphics.composer@2.4", "libhwc2on1adapter", "libhwc2onfbadapter"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.graphics.composer@2.4-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.health-service.example_bin_hw",
+	stem: "android.hardware.health-service.example",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.health-V1-ndk"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.health-service.example"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.media.c2@1.1-unisoc-service_bin_hw",
+	stem: "android.hardware.media.c2@1.1-unisoc-service",
+	compile_multilib: "32",
+	shared_libs: ["android.hardware.media.c2@1.0", "android.hardware.media.c2@1.1"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.media.c2@1.1-unisoc-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.media.omx@1.0-service_bin_hw",
+	stem: "android.hardware.media.omx@1.0-service",
+	compile_multilib: "32",
+	shared_libs: ["android.hardware.media.omx@1.0", "android.hidl.memory@1.0"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.media.omx@1.0-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.security.keymint@2.0-unisoc.service.trusty_bin_hw",
+	stem: "android.hardware.security.keymint@2.0-unisoc.service.trusty",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.security.keymint-V2-ndk", "android.hardware.security.secureclock-V1-ndk", "android.hardware.security.sharedsecret-V1-ndk"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.security.keymint@2.0-unisoc.service.trusty"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.sensors-service.multihal_bin_hw",
+	stem: "android.hardware.sensors-service.multihal",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.sensors-V1-ndk", "android.hardware.sensors@2.0", "android.hardware.sensors@2.0-ScopedWakelock", "android.hardware.sensors@2.1"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.sensors-service.multihal"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.usb-service.example_bin_hw",
+	stem: "android.hardware.usb-service.example",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.usb-V1-ndk"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.usb-service.example"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_android.hardware.wifi@1.0-service_bin_hw",
+	stem: "android.hardware.wifi@1.0-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.wifi@1.0", "android.hardware.wifi@1.1", "android.hardware.wifi@1.2", "android.hardware.wifi@1.3", "android.hardware.wifi@1.4", "android.hardware.wifi@1.5", "android.hardware.wifi@1.6"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/android.hardware.wifi@1.0-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_hostapd_bin_hw",
+	stem: "hostapd",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.wifi.hostapd-V1-ndk"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/hostapd"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_urild_bin_hw",
+	stem: "urild",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/urild"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.biometrics.fingerprint@2.1-service_bin_hw",
+	stem: "vendor.sprd.hardware.biometrics.fingerprint@2.1-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.biometrics.fingerprint@2.1"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.biometrics.fingerprint@2.1-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.boot@1.2-service_bin_hw",
+	stem: "vendor.sprd.hardware.boot@1.2-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.boot@1.0", "android.hardware.boot@1.1", "android.hardware.boot@1.2"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.boot@1.2-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.connmgr@1.0-service_bin_hw",
+	stem: "vendor.sprd.hardware.connmgr@1.0-service",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.connmgr@1.0-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.gnss@2.2-service_bin_hw",
+	stem: "vendor.sprd.hardware.gnss@2.2-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.gnss.measurement_corrections@1.0", "android.hardware.gnss.measurement_corrections@1.1", "android.hardware.gnss.visibility_control@1.0", "android.hardware.gnss@1.0", "android.hardware.gnss@1.1", "android.hardware.gnss@2.0", "android.hardware.gnss@2.1"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.gnss@2.2-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.lights-service_bin_hw",
+	stem: "vendor.sprd.hardware.lights-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.light-V2-ndk"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.lights-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.memtrack-service_bin_hw",
+	stem: "vendor.sprd.hardware.memtrack-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.memtrack-V1-ndk"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.memtrack-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.network-service_bin_hw",
+	stem: "vendor.sprd.hardware.network-service",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.network-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.thermal@2.0-service_bin_hw",
+	stem: "vendor.sprd.hardware.thermal@2.0-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.thermal@1.0", "android.hardware.thermal@2.0"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.thermal@2.0-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.trusty-service_bin_hw",
+	stem: "vendor.sprd.hardware.trusty-service",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.trusty-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.vibrator-service_bin_hw",
+	stem: "vendor.sprd.hardware.vibrator-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.vibrator-V2-ndk"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.vibrator-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.sprd.hardware.wcn@1.0-service_bin_hw",
+	stem: "vendor.sprd.hardware.wcn@1.0-service",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.sprd.hardware.wcn@1.0-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_vendor.unisoc.hardware.power-service_bin_hw",
+	stem: "vendor.unisoc.hardware.power-service",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.power-V3-ndk"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/vendor.unisoc.hardware.power-service"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_wpa_supplicant_bin_hw",
+	stem: "wpa_supplicant",
+	compile_multilib: "64",
+	shared_libs: ["android.hardware.wifi.supplicant-V1-ndk"],
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/hw/wpa_supplicant"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_modem_control_bin",
+	stem: "modem_control",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/modem_control"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_tee_rpc_bin",
+	stem: "tee_rpc",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/tee_rpc"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_thermald_bin",
+	stem: "thermald",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/thermald"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "s681ln_vendor_uniber_bin",
+	stem: "uniber",
+	compile_multilib: "64",
+	owner: "itel",
+	srcs: ["proprietary/vendor/bin/uniber"],
+	check_elf_files: false,
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	soc_specific: true,
+}
+
